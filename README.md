@@ -8,7 +8,7 @@ Get **gmvr_module.zip** from the [latest release](../../releases/latest).
 ## Install
 1. In Steam, right-click Garry's Mod > Manage > Browse local files.
 2. Drag everything from the zip into that folder.
-3. Restart Garry's Mod. It has to be the 64-bit version (Steam > Properties > Betas > x86-64).
+3. Restart Garry's Mod. The normal version for Windows is fine, no beta needed.
 
 ## Remove
 Delete these two files:
